@@ -41,7 +41,9 @@ class Myrient:
             for item in items[2:]:
                 if item is not None:
                     elem = item.find("a")
-                    self.__roms_list.append((elem.text, self.__console_list[console_idx][1] + elem["href"]))
+                    size_elem = item.find_all("td")[1]
+                    size = size_elem.text.strip() if size_elem else "Unknown"
+                    self.__roms_list.append((elem.text, self.__console_list[console_idx][1] + elem["href"], size))
             return self.__roms_list
         except:
             return []

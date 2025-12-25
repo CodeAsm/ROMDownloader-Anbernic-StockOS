@@ -138,12 +138,13 @@ def load_roms_menu():
 	gr.draw_rectangle_r([10, 40, 630, 440], 15, fill=gr.colorGrayD2, outline=None)
 	gr.draw_text((320, 20), "ROMDownloader v0.4-alpha", anchor="mm")
 
-	
-
 	start_idx = int(roms_selected_position / max_elem) * max_elem
 	end_idx = start_idx + max_elem
 	for i, r in enumerate(roms_list[start_idx:end_idx]):
-		row_list(r[0] if len(r[0]) <= 50 else r[0][:48] + "...", (20, 50 + (i * 35)), 600, i == (roms_selected_position % max_elem))
+		row_list(
+			(r[0] if len(r[0]) <= 50 else r[0][:48] + "...").ljust(50) + r[2].rjust(10),
+			(20, 50 + (i * 35)), 600,
+			i == (roms_selected_position % max_elem))
 	
 	button_circle((30, 460), "A", "Download")
 	button_circle((170, 460), "B", "Back")

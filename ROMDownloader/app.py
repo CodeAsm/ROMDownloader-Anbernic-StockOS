@@ -58,7 +58,7 @@ def load_console_menu():
 	gr.draw_clear()
 	
 	gr.draw_rectangle_r([10, 40, 630, 440], 15, fill=gr.colorGrayD2, outline=None)
-	gr.draw_text((320, 20), "ROMDownloader", anchor="mm")
+	gr.draw_text((320, 20), "ROMDownloader v0.4-alpha", anchor="mm")
 
 	start_idx = int(selected_position / max_elem) * max_elem
 	end_idx = start_idx + max_elem
@@ -66,7 +66,7 @@ def load_console_menu():
 		row_list(c[0], (20, 50 + (i * 35)), 600, i == (selected_position % max_elem))
 
 	button_circle((30, 460), "A", "Select")
-	button_circle((133, 460), "M", "Exit")
+	button_circle((133, 460), "M|F", "Exit")
 
 	gr.draw_paint()
 
@@ -136,7 +136,7 @@ def load_roms_menu():
 	gr.draw_clear()
 
 	gr.draw_rectangle_r([10, 40, 630, 440], 15, fill=gr.colorGrayD2, outline=None)
-	gr.draw_text((320, 20), "ROMDownloader", anchor="mm")
+	gr.draw_text((320, 20), "ROMDownloader v0.4-alpha", anchor="mm")
 
 	
 
@@ -148,7 +148,7 @@ def load_roms_menu():
 	button_circle((30, 460), "A", "Download")
 	button_circle((170, 460), "B", "Back")
 	button_circle((260, 460), "Y", "SD: {}".format(an.get_sd_storage()))
-	button_circle((355, 460), "M", "Exit")
+	button_circle((355, 460), "M|F", "Exit")
 
 	gr.draw_paint()
 

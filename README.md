@@ -2,6 +2,9 @@
 
 ![Platform](https://img.shields.io/badge/platform-Anbernic-orange.svg) ![Platform](https://img.shields.io/badge/platform-Knulli-green.svg)
 
+> ⚠️ **Warning**
+> Myrient will shut down on 31 March 2026. Download any content you find important.
+
 ROMDownloader is a lightweight application designed to simplify the process of downloading ROMs directly onto Anbernic devices. With a user-friendly interface and seamless integration, it allows users to browse and download ROMs without needing to manually transfer files via a PC.
 
 ## Features
